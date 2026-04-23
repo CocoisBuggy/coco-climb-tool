@@ -1,0 +1,8 @@
+[tool.ariadne-codegen]
+schema_path = "schema.graphql"
+queries_path = "queries.graphql"
+target_package_name = "generated"
+target_package_path = "generated"
+client_name = "GQLClient"
+client_class_name = "GQLClient"
+async_client = false
