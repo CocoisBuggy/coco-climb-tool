@@ -21,6 +21,8 @@
       {
         devShells.default = pkgs.mkShell {
           buildInputs = [
+            pkgs.litecli
+
             (pkgs.python3.withPackages (
               ps: with ps; [
                 gql
@@ -28,10 +30,12 @@
                 rich
                 pandas
                 pygments
+                requests-toolbelt
 
                 strawberry-graphql
                 typer
                 libcst
+                prompt-toolkit
               ]
             ))
           ];
